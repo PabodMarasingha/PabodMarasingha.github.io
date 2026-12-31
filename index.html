@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chethisha Marasingha | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="bg"></canvas>
+  <nav>
+    <a href="#home"><b>CM.</b></a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#testing">QA</a>
+    <a href="#experience">Experience</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header id="home" class="hero">
+    <div>
+      <span class="badge">Open to internships</span>
+      <h1>Hi, I'm Chethisha Marasingha</h1>
+      <p>IT undergraduate who designs, builds and tests web products.</p>
+      <a class="button" href="#projects">View my work</a>
+      <a class="button ghost" href="cv.pdf" download>Download CV</a>
+    </div>
+    <div class="portrait tilt"><img src="photo.jpg" alt="Chethisha Marasingha"></div>
+  </header>
+
+  <div class="marquee">
+    <div>
+      <span>UI/UX design ✦ Web development ✦ Quality assurance ✦ Laravel ✦ Figma ✦ Selenium ✦&nbsp;</span>
+      <span>UI/UX design ✦ Web development ✦ Quality assurance ✦ Laravel ✦ Figma ✦ Selenium ✦&nbsp;</span>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <p class="lead">I'm studying BSc (Hons) in Information Technology at BCI Campus, Negombo (expected 2028). I enjoy UI/UX design, web development and testing, and I lead a student development team.</p>
+  </section>
+
+  <section id="skills">
+    <h2>What I work with</h2>
+    <div class="grid">
+      <article class="card tilt"><h3>Design</h3><div class="chips"><span>UI/UX</span><span>Figma</span><span>Canva</span><span>Graphic design</span><span>CapCut</span></div></article>
+      <article class="card tilt"><h3>Development</h3><div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP</span><span>Laravel</span><span>C#</span><span>Python</span><span>C++</span></div></article>
+      <article class="card tilt"><h3>Testing</h3><div class="chips"><span>Manual testing</span><span>Test cases</span><span>Bug reporting</span><span>Selenium</span><span>Jira</span><span>TestRail</span></div></article>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Featured projects</h2>
+    <div class="grid">
+      <article class="card wide">
+        <h3>BCI Organic Hub</h3>
+        <p>Healthy-meal ordering and delivery platform built by a team of four, with customer, kitchen, rider and admin areas. I'm the project leader.</p>
+        <p>Testing: our team ran 16 manual test cases covering all four roles, and all passed.</p>
+        <div class="shots">
+          <a href="images/organic-home.jpg" target="_blank"><img src="images/organic-home.jpg" alt="BCI Organic Hub welcome page"></a>
+          <a href="images/organic-admin.jpg" target="_blank"><img src="images/organic-admin.jpg" alt="BCI Organic Hub admin dashboard"></a>
+        </div>
+        <small>Laravel 12, Livewire 4, Tailwind CSS, SQLite</small>
+      </article>
+      <article class="card tilt">
+        <a href="images/cinespark.jpg" target="_blank"><img class="thumb" src="images/cinespark.jpg" alt="CineSpark recommendations page"></a>
+        <h3>CineSpark</h3><p>Movie recommender using Spark ALS (RMSE 0.87), scale tested on 25 million ratings.</p><small>Python, PySpark, Hadoop, Streamlit</small>
+      </article>
+      <article class="card tilt">
+        <a href="images/expense.jpg" target="_blank"><img class="thumb" src="images/expense.jpg" alt="Expense Tracker main screen"></a>
+        <h3>Expense Tracker</h3><p>Desktop app with login, monthly salary, category filters, spending dashboard and budget alerts.</p><small>C#, Windows Forms</small>
+      </article>
+      <article class="card tilt"><h3>Newtonian's Telescope</h3><p>Frontend developer and UI/UX designer in a team.</p><small>Python, PyQt5, Figma, NumPy</small></article>
+      <article class="card tilt"><h3>Learning Management System</h3><p>My first project, a small-scale LMS.</p><small>C++</small></article>
+    </div>
+  </section>
+
+  <section id="testing">
+    <h2>QA work</h2>
+    <div class="grid">
+      <article class="card tilt wide">
+        <h3>OrangeHRM test run in TestRail</h3>
+        <p>Coursework test run covering login, PIM, leave management and admin user management.</p>
+        <div class="chips"><span>7 tests executed</span><span>4 passed</span><span>2 failed</span><span>1 blocked</span></div>
+        <small>TestRail, manual testing</small>
+      </article>
+      <article class="card tilt"><h3>Tax calculator test case</h3><p>Checked monthly relief, taxable income and the 6% slab for an LKR 200,000 salary. Expected tax of LKR 3,000, and it passed.</p><small>Test case design</small></article>
+      <article class="card tilt"><h3>Online shop "Buy now" test case</h3><p>Tested choosing a TV brand and product, then sending it to the cart. It passed.</p><small>Functional testing</small></article>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience and leadership</h2>
+    <ul class="timeline">
+      <li><b>Freelance Graphic Designer and Web Developer</b><span>Upwork, 2024 to 2025</span></li>
+      <li><b>Graphic Designer</b><span>Furniture shop</span></li>
+      <li><b>Cashier and Receptionist, then Chef</b><span>Restaurant</span></li>
+      <li><b>Executive Director Committee</b><span>Leo Club of BCI</span></li>
+      <li><b>Member and Coordinator</b><span>BCI Coding Club, 2024 to 2025</span></li>
+      <li><b>Co-organiser</b><span>Codemize inter-school coding competition, 2024 and 2025</span></li>
+    </ul>
+  </section>
+
+  <section id="contact">
+    <h2>Let's work together</h2>
+    <a class="button" href="mailto:chethishapabod@gmail.com">Email me</a>
+    <a class="button ghost" href="https://linkedin.com/in/chethisha-pabod-3bb051306">LinkedIn</a>
+    <a class="button ghost" href="https://github.com/PabodMarasingha">GitHub</a>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
